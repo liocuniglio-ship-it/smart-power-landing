@@ -87,7 +87,7 @@ const Index = () => {
             {/* Desktop nav */}
             <nav className="hidden gap-6 md:flex">
               {NAV_LINKS.map((link) => (
-                <a key={link.href} href={link.href} className="text-sm font-medium text-white/70 transition-colors hover:text-white">{link.label}</a>
+                <a key={link.href} href={link.href} className="text-sm font-medium text-white/85 transition-colors hover:text-white">{link.label}</a>
               ))}
             </nav>
 
@@ -101,7 +101,7 @@ const Index = () => {
           {menuOpen && (
             <nav className="border-t border-white/10 px-4 py-3 md:hidden">
               {NAV_LINKS.map((link) => (
-                <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-medium text-white/70 hover:text-white">{link.label}</a>
+                <a key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="block py-2 text-sm font-medium text-white/85 hover:text-white">{link.label}</a>
               ))}
             </nav>
           )}
@@ -114,7 +114,7 @@ const Index = () => {
             <br />
             <span className="text-primary">Mantenimiento Preventivo y Correctivo.</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/70 sm:text-lg">
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             Nuestra visión es ser referentes del mercado en soluciones de energía, reconocidos por nuestra
             capacidad de respuesta, eficiencia y seguridad en la venta, alquiler y mantenimiento de Grupos
             Electrógenos y Tableros de Transferencia.
@@ -130,11 +130,11 @@ const Index = () => {
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl text-white">A qué nos dedicamos</h2>
             <div className="mt-10 grid gap-6 sm:grid-cols-2">
               {VALUES.map((v) => (
-                <div key={v.title} className="flex gap-4 rounded-lg border border-white/10 bg-white/5 p-5">
+                <div key={v.title} className="flex gap-4 rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-5">
                   <v.icon className="h-5 w-5 shrink-0 text-primary mt-1" />
                   <div>
                     <h3 className="font-semibold text-white">{v.title}</h3>
-                    <p className="mt-1 text-sm text-white/60">{v.desc}</p>
+                    <p className="mt-1 text-sm text-white/80">{v.desc}</p>
                   </div>
                 </div>
               ))}
@@ -146,19 +146,19 @@ const Index = () => {
         <section id="mantenimiento" className="border-t border-white/10">
           <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl text-white">Mantenimiento Preventivo y Correctivo</h2>
-            <p className="mt-2 max-w-3xl text-white/60">
+            <p className="mt-2 max-w-3xl text-white/80">
               Aseguramos la disponibilidad de tu grupo electrógeno con planes programados y respuesta técnica ante fallas.
             </p>
             <div className="mt-10 grid gap-6 md:grid-cols-2">
-              <div className="rounded-lg border border-white/10 bg-white/5 p-6">
+              <div className="rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-6">
                 <div className="flex items-center gap-3">
                   <Wrench className="h-6 w-6 shrink-0 text-primary" />
                   <h3 className="text-lg font-semibold text-white">Mantenimiento Preventivo</h3>
                 </div>
-                <p className="mt-3 text-sm text-white/70">
+                <p className="mt-3 text-sm text-white/85">
                   Rutinas programadas para evitar cortes y prolongar la vida útil del equipo.
                 </p>
-                <ul className="mt-4 space-y-2 text-sm text-white/70">
+                <ul className="mt-4 space-y-2 text-sm text-white/85">
                   <li>• Cambio de aceite, filtros y refrigerante</li>
                   <li>• Pruebas de arranque y transferencia</li>
                   <li>• Revisión de baterías, tableros y protecciones</li>
@@ -166,15 +166,15 @@ const Index = () => {
                 </ul>
               </div>
 
-              <div className="rounded-lg border border-white/10 bg-white/5 p-6">
+              <div className="rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-6">
                 <div className="flex items-center gap-3">
                   <AlertTriangle className="h-6 w-6 shrink-0 text-primary" />
                   <h3 className="text-lg font-semibold text-white">Mantenimiento Correctivo</h3>
                 </div>
-                <p className="mt-3 text-sm text-white/70">
+                <p className="mt-3 text-sm text-white/85">
                   Diagnóstico y reparación ante fallas. Guardia técnica 24/7 los 365 días del año para clientes abonados.
                 </p>
-                <ul className="mt-4 space-y-2 text-sm text-white/70">
+                <ul className="mt-4 space-y-2 text-sm text-white/85">
                   <li>• Detección y reparación de fallas mecánicas y eléctricas</li>
                   <li>• Reemplazo de componentes originales</li>
                   <li>• Puesta en marcha y verificación de funcionamiento</li>
@@ -189,14 +189,14 @@ const Index = () => {
         <section id="faq" className="border-t border-white/10">
           <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl text-white">Preguntas Frecuentes</h2>
-            <p className="mt-2 text-white/60">Respuestas rápidas sobre nuestros servicios de grupos electrógenos.</p>
+            <p className="mt-2 text-white/80">Respuestas rápidas sobre nuestros servicios de grupos electrógenos.</p>
             <div className="mt-8 space-y-4">
               {FAQS.map((f) => (
-                <details key={f.q} className="group rounded-lg border border-white/10 bg-white/5 p-5">
+                <details key={f.q} className="group rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-5">
                   <summary className="cursor-pointer list-none font-semibold text-white marker:hidden">
                     {f.q}
                   </summary>
-                  <p className="mt-3 text-sm leading-relaxed text-white/70">{f.a}</p>
+                  <p className="mt-3 text-sm leading-relaxed text-white/85">{f.a}</p>
                 </details>
               ))}
             </div>
@@ -207,7 +207,7 @@ const Index = () => {
         <section id="contacto" className="border-t border-white/10">
           <div className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
             <h2 className="text-2xl font-bold tracking-tight sm:text-3xl text-white">Contacto</h2>
-            <p className="mt-2 text-white/60">Estamos para ayudarte. Elegí el canal que prefieras.</p>
+            <p className="mt-2 text-white/80">Estamos para ayudarte. Elegí el canal que prefieras.</p>
 
             <div className="mt-10 grid gap-6 sm:grid-cols-3">
               {/* WhatsApp */}
@@ -215,42 +215,42 @@ const Index = () => {
                 href="https://wa.me/5491122462787?text=Hola%2C%20me%20contacto%20desde%20la%20web%20de%20Ostec%20Energy."
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-4 rounded-lg border border-white/10 bg-white/5 p-6 transition-colors hover:bg-white/10"
+                className="flex items-center gap-4 rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-6 transition-colors hover:bg-black/80"
               >
                 <MessageCircle className="h-6 w-6 shrink-0 text-green-400" />
                 <div>
                   <p className="font-semibold text-white">WhatsApp</p>
-                  <p className="text-sm text-white/60">(011) 2246 2787</p>
+                  <p className="text-sm text-white/80">(011) 2246 2787</p>
                 </div>
               </a>
 
               {/* Mail Comercial */}
               <a
                 href="mailto:comercial@ostecenergy.com.ar"
-                className="flex items-center gap-4 rounded-lg border border-white/10 bg-white/5 p-6 transition-colors hover:bg-white/10"
+                className="flex items-center gap-4 rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-6 transition-colors hover:bg-black/80"
               >
                 <Mail className="h-6 w-6 shrink-0 text-primary" />
                 <div>
                   <p className="font-semibold text-white">Mail Comercial</p>
-                  <p className="text-sm text-white/60">comercial@ostecenergy.com.ar</p>
+                  <p className="text-sm text-white/80">comercial@ostecenergy.com.ar</p>
                 </div>
               </a>
 
               {/* Mail Técnico */}
               <a
                 href="mailto:tecnica@ostecnergy.com.ar"
-                className="flex items-center gap-4 rounded-lg border border-white/10 bg-white/5 p-6 transition-colors hover:bg-white/10"
+                className="flex items-center gap-4 rounded-lg border border-white/10 bg-black/70 backdrop-blur-sm p-6 transition-colors hover:bg-black/80"
               >
                 <Mail className="h-6 w-6 shrink-0 text-primary" />
                 <div>
                   <p className="font-semibold text-white">Mail Técnico</p>
-                  <p className="text-sm text-white/60">tecnica@ostecnergy.com.ar</p>
+                  <p className="text-sm text-white/80">tecnica@ostecnergy.com.ar</p>
                 </div>
               </a>
             </div>
 
             {/* Ubicación */}
-            <div className="mt-8 flex items-center gap-3 text-white/60">
+            <div className="mt-8 flex items-center gap-3 text-white/80">
               <MapPin className="h-5 w-5 shrink-0" />
               <p>Ciudad Autónoma De Buenos Aires - Argentina</p>
             </div>
@@ -260,7 +260,7 @@ const Index = () => {
         {/* Footer */}
         <footer className="border-t border-white/10 bg-black/40">
           <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 text-center">
-            <p className="text-sm text-white/60">Ostec Energy es la mejor opción.</p>
+            <p className="text-sm text-white/80">Ostec Energy es la mejor opción.</p>
             <p className="mt-2 text-xs text-white/40">© {new Date().getFullYear()} Ostec Energy. Todos los derechos reservados.</p>
           </div>
         </footer>

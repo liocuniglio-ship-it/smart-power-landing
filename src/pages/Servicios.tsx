@@ -23,7 +23,7 @@ const Servicios = () => {
             <a href="/">
               <img src={ostecLogo} alt="Ostec Energy" className="h-16 w-auto sm:h-20" />
             </a>
-            <a href="/" className="flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white transition-colors">
+            <a href="/" className="flex items-center gap-2 text-sm font-medium text-white/85 hover:text-white transition-colors">
               <ArrowLeft className="h-4 w-4" />
               Volver al inicio
             </a>
@@ -36,7 +36,7 @@ const Servicios = () => {
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl text-white">
               Nuestros Servicios
             </h1>
-            <p className="mt-4 text-white/60 text-lg">
+            <p className="mt-4 text-white/80 text-lg">
               Soluciones integrales para grupos electrógenos y tableros de transferencia.
             </p>
           </div>
@@ -116,7 +116,7 @@ const Servicios = () => {
         <footer className="border-t border-white/10 bg-black/40">
           <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
             <p className="text-lg font-semibold text-white">Ostec Energy es la mejor opción.</p>
-            <div className="mt-4 space-y-1 text-sm text-white/70">
+            <div className="mt-4 space-y-1 text-sm text-white/85">
               <p>📍 Ciudad Autónoma De Buenos Aires - Argentina</p>
               <p>📞 (011) 2246 2787</p>
               <p>✉️ comercial@ostecenergy.com.ar</p>

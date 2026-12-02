@@ -21,7 +21,7 @@ const Trabajos = () => {
             <a href="/">
               <img src={ostecLogo} alt="Ostec Energy" className="h-20 w-auto sm:h-28 rounded-md" />
             </a>
-            <a href="/" className="flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white transition-colors">
+            <a href="/" className="flex items-center gap-2 text-sm font-medium text-white/85 hover:text-white transition-colors">
               <ArrowLeft className="h-4 w-4" />
               Volver al inicio
             </a>
@@ -30,10 +30,10 @@ const Trabajos = () => {
 
         <main className="mx-auto max-w-5xl px-4 py-16 sm:px-6 sm:py-20">
           <h1 className="text-3xl font-bold tracking-tight sm:text-4xl text-white">Trabajos Realizados</h1>
-          <p className="mt-4 text-white/60 text-lg">Galería de proyectos completados por Ostec Energy.</p>
+          <p className="mt-4 text-white/80 text-lg">Galería de proyectos completados por Ostec Energy.</p>
 
           {/* Placeholder */}
-          <div className="mt-12 flex flex-col items-center justify-center rounded-lg border border-dashed border-white/20 bg-white/5 py-20">
+          <div className="mt-12 flex flex-col items-center justify-center rounded-lg border border-dashed border-white/20 bg-black/70 backdrop-blur-sm py-20">
             <ImageIcon className="h-12 w-12 text-white/30" />
             <p className="mt-4 text-white/40 text-sm">Próximamente — Fotos de trabajos realizados</p>
           </div>
@@ -42,7 +42,7 @@ const Trabajos = () => {
         {/* Footer */}
         <footer className="border-t border-white/10 bg-black/40">
           <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 text-center">
-            <p className="text-sm text-white/60">Ostec Energy es la mejor opción.</p>
+            <p className="text-sm text-white/80">Ostec Energy es la mejor opción.</p>
             <p className="mt-2 text-xs text-white/40">© {new Date().getFullYear()} Ostec Energy. Todos los derechos reservados.</p>
           </div>
         </footer>
